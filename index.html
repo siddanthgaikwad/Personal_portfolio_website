@@ -140,15 +140,15 @@ const projects=[
 document.getElementById('project-grid').innerHTML=projects.map(p=>
 `<article class="card"><p class="date">${p[1]}</p><h3><a href="${p[4]}" target="_blank" rel="noopener">${p[0]}</a></h3><p class="skills">Skills: ${p[2]}</p><p>${p[3]}</p><p style="margin-top:12px"><a href="${p[4]}" target="_blank" rel="noopener">Open project →</a></p></article>`).join('');
 const certs=[
-["IBM DevOps and Software Engineering","IBM / Coursera • Nov 2024","EM1HI6GFMZBU","https://coursera.org/verify/professional-cert/EM1HI6GFMZBU"],
-["Deep Learning","NPTEL • Nov 2025","NPTEL25CS106S458700587",""],
-["Introduction to Internet of Things","NPTEL • Nov 2025","NPTEL25CS147S958700377",""],
-["Software Testing and Automation Specialization","University of Minnesota / Coursera • Nov 2025","5UQY7V6ZK15Q","https://coursera.org/verify/specialization/5UQY7V6ZK15Q"],
-["Electronic Arts Software Engineering Job Simulation","Forage • Jun 2025","SGAFxZpog2NRvsw8u",""],
-["Getting Started with AI and Machine Learning","LinkedIn Learning • Mar 2023","",""]
+["IBM DevOps and Software Engineering","IBM / Coursera • Nov 2024","EM1HI6GFMZBU","https://coursera.org/verify/professional-cert/EM1HI6GFMZBU","https://drive.google.com/file/d/1NVfjZEb04XhVcMTzADclhFDH3L5WicaF/view?usp=drivesdk"],
+["Deep Learning","NPTEL • Nov 2025","NPTEL25CS106S458700587","","https://drive.google.com/file/d/1IfOrZNyfic8tflNLz6L7G3XAH6G9dgAZ/view?usp=drivesdk"],
+["Introduction to Internet of Things","NPTEL • Nov 2025","NPTEL25CS147S958700377","","https://drive.google.com/file/d/13SyzU8BpEhN5zn1ztUTGTIr2irA6cQCE/view?usp=drivesdk"],
+["Software Testing and Automation Specialization","University of Minnesota / Coursera • Nov 2025","5UQY7V6ZK15Q","https://coursera.org/verify/specialization/5UQY7V6ZK15Q","https://drive.google.com/file/d/1abSzUVm8e6bwMwvevAmD2-mw8LZEbKXm/view?usp=drivesdk"],
+["Electronic Arts Software Engineering Job Simulation","Forage • Jun 2025","SGAFxZpog2NRvsw8u","","https://drive.google.com/file/d/1usDzlbDoIAtIbBeXeJwKnkvcOvAfotYS/view?usp=drivesdk"],
+["Getting Started with AI and Machine Learning","LinkedIn Learning • Mar 2023","","","https://drive.google.com/file/d/1255xlL8_UEyDuqzjE-JRqXfNfKKCp2lL/view?usp=drivesdk"]
 ];
 document.getElementById('cert-grid').innerHTML=certs.map(c=>
-`<article class="card"><h3>${c[0]}</h3><p class="date">${c[1]}</p>${c[2]?`<p class="cred">Credential ID: ${c[2]}</p>`:''}${c[3]?`<p style="margin-top:10px"><a href="${c[3]}" target="_blank" rel="noopener">Verify credential →</a></p>`:''}</article>`).join('');
+`<article class="card"><h3>${c[0]}</h3><p class="date">${c[1]}</p>${c[2]?`<p class="cred">Credential ID: ${c[2]}</p>`:''}<p style="margin-top:10px">${c[4]?`<a href="${c[4]}" target="_blank" rel="noopener">📜 Open certificate →</a>`:''}${c[3]?` &nbsp; <a href="${c[3]}" target="_blank" rel="noopener">Verify credential →</a>`:''}</p></article>`).join('');
 </script>
 </body>
 </html>
