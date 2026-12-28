@@ -1,677 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Siddanth Gaikwad Portfolio</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siddanth Gaikwad — DevOps | Machine Learning | Full Stack Developer</title>
+<meta name="description" content="Gaikwad Siddanth — DevOps, Machine Learning and Full Stack Developer. Docker, Kubernetes, CI/CD, Python, MERN, Spring Boot. 2026 B.Tech CSE, Hyderabad. Available immediately.">
+<style>
+:root{--bg:#070b14;--bg2:#0b1220;--card:#101a2e;--card2:#0d1626;--text:#e8eefc;--muted:#9fb0d0;--accent:#38bdf8;--accent2:#a78bfa;--accent3:#34d399;--border:#1e2c47}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,rgba(56,189,248,.18),transparent),radial-gradient(800px 400px at 0% 20%,rgba(167,139,250,.14),transparent),var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;background:rgba(7,11,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:10px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--text)}.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:20px;list-style:none;flex-wrap:wrap}nav ul a{color:var(--muted);font-weight:600}nav ul a:hover{color:var(--text);text-decoration:none}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.5fr 1fr;gap:44px;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr;text-align:center}.btns{justify-content:center}}
+.badge{display:inline-block;padding:6px 14px;border:1px solid var(--accent3);color:var(--accent3);border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:18px}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.12;margin-bottom:14px}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.05rem,2.6vw,1.35rem);font-weight:700;color:var(--text);margin-bottom:12px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:26px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:12px;font-weight:700;border:1px solid var(--border);color:var(--text);background:var(--card)}
+.btn.primary{background:linear-gradient(90deg,#0284c7,#7c3aed);border:none;color:#fff}
+.btn:hover{transform:translateY(-2px);text-decoration:none;transition:.2s}
+.photo{justify-self:center;width:min(320px,80vw);aspect-ratio:1;object-fit:cover;border-radius:28px;border:3px solid var(--border);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+section{padding:58px 0}
+h2{font-size:2rem;margin-bottom:8px}h2 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin-bottom:30px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--border);border-radius:18px;padding:24px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card h3{font-size:1.12rem;margin-bottom:6px}.card h3 a{color:var(--text)}
+.date{color:var(--accent3);font-weight:700;font-size:.88rem}
+.skills{color:var(--accent);font-size:.9rem;font-weight:600;margin:8px 0}
+.card p{color:var(--muted);font-size:.96rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:8px 16px;background:var(--card);border:1px solid var(--border);border-radius:999px;font-weight:600;font-size:.92rem}
+.skillgroup{margin-bottom:26px}.skillgroup h3{margin-bottom:12px}
+.features{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.features li{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;color:var(--muted)}
+.features li strong{color:var(--text)}
+.cert{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cred{color:var(--muted);font-size:.86rem;word-break:break-all}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+footer{border-top:1px solid var(--border);padding:30px 0;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#home">Siddanth <span>Gaikwad</span></a>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet" />
+<header class="hero wrap" id="home">
+<div>
+<span class="badge">🟢 Available Immediately</span>
+<h1>Hi, I am <span class="grad">Siddanth Gaikwad</span></h1>
+<p class="role">🚀 DevOps | Machine Learning | Full Stack Developer</p>
+<p class="sub">Docker • Kubernetes • CI/CD • Python • MERN • Spring Boot<br>2026 B.Tech CSE, Lovely Professional University • Hyderabad, India</p>
+<div class="btns">
+<a class="btn primary" href="https://github.com/siddanthgaikwad" target="_blank" rel="noopener">💻 GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/siddanthgaikwad/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="#projects">View Projects</a>
+</div>
+</div>
+<img class="photo" src="images/IMG_5137.jpg" alt="Portrait of Siddanth Gaikwad">
+</header>
 
-    <!-- CSS Libraries -->
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
-    <link rel="stylesheet" href="css/animate.css" />
-    <link rel="stylesheet" href="css/owl.carousel.min.css" />
-    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
-    <link rel="stylesheet" href="css/magnific-popup.css" />
-    <link rel="stylesheet" href="css/aos.css" />
-    <link rel="stylesheet" href="css/ionicons.min.css" />
-    <link rel="stylesheet" href="css/flaticon.css" />
-    <link rel="stylesheet" href="css/icomoon.css" />
-    <link rel="stylesheet" href="css/style.css" />
+<section id="about"><div class="wrap">
+<h2>About <span class="grad">Me</span></h2>
+<p class="lead">DevOps, Machine Learning and Full Stack developer who builds and deploys end-to-end systems — not just notebooks.</p>
+<ul class="features">
+<li>☸️ <strong>Kubernetes deployments</strong> with Prometheus &amp; Grafana monitoring</li>
+<li>🔁 <strong>Jenkins CI/CD pipelines</strong> with Docker and DockerHub</li>
+<li>📦 <strong>SmartCourier</strong> — 6 Spring Boot microservices with RabbitMQ, Eureka &amp; Zipkin</li>
+<li>👁️ <strong>Real-time computer vision</strong> at 15–20 FPS with YOLO</li>
+<li>🌐 <strong>MERN apps</strong> with Stripe payments &amp; role-based dashboards — InstaStay is live</li>
+<li>📩 <strong>Open to</strong> DevOps, Machine Learning/AI and Full Stack roles</li>
+</ul>
+</div></section>
 
-    <style>
-      /*======================================
-      //--//-->   ABOUT
-      ======================================*/
-      .about-mf .box-shadow-full {
-        padding-top: 4rem;
-        padding-bottom: 4rem;
-      }
-      .about-mf .about-img {
-        margin-bottom: 2rem;
-      }
-      .about-mf .about-img img {
-        margin-left: 10px;
-      }
-      .skill-mf .progress {
-        margin: 0.5rem 0 1.2rem 0;
-        border-radius: 0;
-        height: 0.7rem;
-      }
-      .skill-mf .progress .progress-bar {
-        height: 0.7rem;
-        background-color: #ffbd39;
-      }
+<section id="skills"><div class="wrap">
+<h2>Important <span class="grad">Skills</span></h2>
+<p class="lead">Balanced across all three roles.</p>
+<div class="skillgroup"><h3>☸️ DevOps</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">CI/CD</span><span class="chip">Linux</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">AWS Fundamentals</span><span class="chip">Ansible</span><span class="chip">Helm</span></div></div>
+<div class="skillgroup"><h3>🧠 Machine Learning / AI</h3><div class="chips"><span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">Artificial Intelligence</span><span class="chip">Deep Learning</span><span class="chip">TensorFlow</span><span class="chip">PyTorch</span><span class="chip">Computer Vision</span><span class="chip">OpenCV</span><span class="chip">YOLOv8</span><span class="chip">NLP</span><span class="chip">FastAPI</span></div></div>
+<div class="skillgroup"><h3>🌐 Full Stack</h3><div class="chips"><span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">Spring Boot</span><span class="chip">MongoDB</span><span class="chip">TypeScript</span><span class="chip">Express</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">REST APIs</span><span class="chip">Java</span><span class="chip">C++</span></div></div>
+</div></section>
 
-      /* Typing animation (JS controls text; CSS draws caret blink) */
-      #typing-animation {
-        position: relative;
-        font-size: 30px;
-        font-weight: bold;
-        color: #fff;
-        overflow: hidden;
-        white-space: nowrap;
-        border-right: 3px solid #fff;
-        animation: caretBlink 0.8s step-end infinite;
-        min-height: 1.2em; /* prevents layout shift */
-        display: inline-block;
-      }
-      @keyframes caretBlink {
-        50% {
-          border-color: transparent;
-        }
-      }
+<section id="projects"><div class="wrap">
+<h2>Projects <span class="grad">(9)</span></h2>
+<p class="lead">Every project with dates, skills and a working GitHub or live link.</p>
+<div class="grid" id="project-grid"></div>
+</div></section>
 
-      /* Project image zoom effect */
-      .zoom-effect {
-        overflow: hidden;
-        transition: transform 0.3s ease-out;
-      }
-      .zoom-effect:hover {
-        transform: scale(1.1);
-      }
-    </style>
-  </head>
+<section id="certifications"><div class="wrap">
+<h2>Important <span class="grad">Certifications</span></h2>
+<p class="lead">With credential IDs for verification.</p>
+<div class="grid" id="cert-grid"></div>
+</div></section>
 
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-    <!-- Navbar -->
-    <nav
-      class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target"
-      id="ftco-navbar"
-      aria-label="Main navigation"
-    >
-      <div class="container">
-        <a class="navbar-brand" href="index.html">Siddanth Gaikwad</a>
-        <button
-          class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle"
-          type="button"
-          data-toggle="collapse"
-          data-target="#ftco-nav"
-          aria-controls="ftco-nav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="oi oi-menu" aria-hidden="true"></span> Menu
-        </button>
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="grid">
+<div class="card"><p class="date">Sep 2022 – May 2026</p><h3>B.Tech Computer Science and Engineering</h3><p>Lovely Professional University</p><p>DevOps, Machine Learning/AI and Full Stack development.</p></div>
+<div class="card"><p class="date">2020 – 2022</p><h3>Higher Secondary School</h3><p>SR Prime Jr College</p></div>
+</div>
+</div></section>
 
-        <div class="collapse navbar-collapse" id="ftco-nav">
-          <ul class="navbar-nav nav ml-auto">
-            <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-            <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-            <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-            <li class="nav-item"><a href="#training-section" class="nav-link"><span>Training</span></a></li>
-            <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-            <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+<section id="contact"><div class="wrap">
+<h2>Contact <span class="grad">Me</span></h2>
+<p class="lead">Available immediately for DevOps, Machine Learning/AI and Full Stack roles.</p>
+<div class="contact">
+<div class="card"><h3>📍 Address</h3><p>Hyderabad, Telangana, India</p></div>
+<div class="card"><h3>📧 Email</h3><p><a href="mailto:siddgaikwad000@gmail.com">siddgaikwad000@gmail.com</a></p></div>
+<div class="card"><h3>📱 Phone</h3><p><a href="tel:+916300684603">+91 6300684603</a></p></div>
+<div class="card"><h3>💻 Profiles</h3><p><a href="https://github.com/siddanthgaikwad" target="_blank" rel="noopener">GitHub</a> • <a href="https://www.linkedin.com/in/siddanthgaikwad/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+</div>
+</div></section>
 
-    <!-- Home -->
-    <section id="home-section" class="hero">
-      <div class="home-slider owl-carousel">
-        <div class="slider-item">
-          <div class="overlay"></div>
-          <div class="container">
-            <div
-              class="row d-md-flex no-gutters slider-text align-items-end justify-content-end"
-              data-scrollax-parent="true"
-            >
-              <div class="one-third js-fullheight order-md-last img">
-                <div class="overlay"></div>
-              </div>
-              <div
-                class="one-forth d-flex align-items-center ftco-animate"
-                data-scrollax=" properties: { translateY: '70%' }"
-              >
-                <div class="text">
-                  <span class="subheading">Hello!</span>
-                  <h1 class="mb-4 mt-3">I am <span>Siddanth Gaikwad</span></h1>
-                  <h2>🚀 DevOps | Machine Learning | Full Stack Developer</h2>
-                  <p>Docker • Kubernetes • CI/CD • Python • MERN • Spring Boot | 2026 B.Tech CSE | Available Immediately</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- you can add more .slider-item slides if needed -->
-      </div>
-    </section>
+<footer><div class="wrap">© 2026 Siddanth Gaikwad. All Rights Reserved.<br>🚀 DevOps • Machine Learning • Full Stack Developer</div></footer>
 
-    <!-- About -->
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-      <div class="container">
-        <div class="row">
-          <div class="row d-flex align-items-stretch">
-            <div class="col-md-6 col-lg-5 d-flex">
-              <div class="img-about img d-flex align-items-stretch">
-                <div class="overlay">
-                  <div class="row">
-                    <div class="col-sm-6 col-md-5">
-                      <div class="about-img">
-                        <img
-                          src="images/IMG_5137.jpg"
-                          class="img-fluid rounded b-shadow-a"
-                          alt="Portrait of Siddanth Gaikwad"
-                          loading="lazy"
-                        />
-                      </div>
-                    </div>
-                    <!-- Details next to profile image -->
-                    <div class="col-sm-6 col-md-7">
-                      <div class="about-info">
-                        <p><span class="title-s">Name: </span> <span>Siddanth Gaikwad</span></p>
-                        <p><span class="title-s">Education: </span> <span>B.Tech CSE, LPU (2022–2026)</span></p>
-                        <p><span class="title-s">Status: </span> <span>Available Immediately</span></p>
-                        <p><span class="title-s">Address: </span> <span>Hyderabad, India</span></p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="skill-mf">
-                    <p class="title-s">Skills</p>
-
-                    <span>Docker / Kubernetes</span> <span class="pull-right">80%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 80%"
-                        aria-valuenow="80"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div>
-
-                    <span>CI/CD / Linux</span> <span class="pull-right">85%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 85%"
-                        aria-valuenow="85"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div>
-
-                    <span>Python</span> <span class="pull-right">90%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 90%"
-                        aria-valuenow="90"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div>
-
-                    <span>React / Node / Spring Boot</span> <span class="pull-right">85%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 85%"
-                        aria-valuenow="85"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div>
-
-                    <span>Machine Learning / Deep Learning</span> <span class="pull-right">80%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 80%"
-                        aria-valuenow="80"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- About text -->
-            <div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-              <div class="row justify-content-start pb-3">
-                <div class="col-md-12 heading-section ftco-animate">
-                  <h1 class="big">About</h1>
-                  <h2 class="mb-4">About Me</h2>
-
-                  <p>🚀 DevOps • Machine Learning • Full Stack Developer | Available Immediately<br>
-🎓 2026 B.Tech CSE, Lovely Professional University, Hyderabad<br>
-☸️ Kubernetes deployments with Prometheus &amp; Grafana<br>
-🔁 Jenkins CI/CD pipelines<br>
-📦 SmartCourier — 6 Spring Boot microservices with RabbitMQ, Eureka, Zipkin<br>
-👁️ Real-time computer vision at 15–20 FPS<br>
-🌐 MERN apps with Stripe/role-based dashboards, InstaStay live<br>
-🛠️ Docker • Kubernetes • CI/CD • Linux • Python • Machine Learning • Artificial Intelligence • Deep Learning • TensorFlow • Computer Vision • React.js • Node.js • Spring Boot • MongoDB<br>
-📩 Open to DevOps, Machine Learning/AI and Full Stack roles.</p>
-
-                  <ul class="about-info mt-4 px-md-0 px-2">
-                    <li class="d-flex"><span>Profile:</span> <span>DevOps | Machine Learning | Full Stack Developer</span></li>
-                    <li class="d-flex"><span>Education:</span> <span>B.Tech Computer Science and Engineering, Lovely Professional University (Sep 2022–May 2026)</span></li>
-                    <li class="d-flex"><span>Language:</span> <span>English, Hindi, Telugu</span></li>
-                    <li class="d-flex">
-                      <span>Tools:</span> <span>Docker, Kubernetes, Jenkins, GitHub Actions, Prometheus, Grafana, Linux, Git</span>
-                    </li>
-                    <li class="d-flex">
-                      <span>Interest:</span> <span>Traveling, Travel Photography &amp; Reading</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="counter-wrap ftco-animate d-flex mt-md-3">
-                <div class="text">
-                  <p class="mb-4">
-                    <span class="number" data-number="9">0</span> <span>+</span>
-                    <span>&nbsp; Projects completed</span>
-                  </p>
-                  <p>
-                    <a
-                      href="https://www.linkedin.com/in/siddanthgaikwad/"
-                      class="btn btn-primary py-3 px-3"
-                      target="_blank"
-                      rel="noopener"
-                      >LinkedIn</a
-                    >
-                  </p>
-                </div>
-              </div>
-            </div>
-            <!-- /About text -->
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Resume (Download) -->
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-      <div class="container">
-        <div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <div class="row justify-content-center mt-5">
-              <div class="col-md-6 text-center ftco-animate">
-                <p>
-                  <a href="files/SpecializedCV.pdf" class="btn btn-primary py-4 px-5" download aria-label="Download CV"
-                    >Download CV</a
-                  >
-                </p>
-              </div>
-            </div>
-            <p>DevOps, Machine Learning and Full Stack — Docker/Kubernetes, CI/CD, Python ML systems and MERN/Spring Boot applications. Available immediately.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Training -->
-    <section class="ftco-section ftco-no-pb" id="training-section">
-      <div class="container">
-        <div class="row">
-          <h1 class="col-md-10 heading-section text-center ftco-animate">Training</h1>
-          <div class="underline"></div>
-        </div>
-        <br />
-        <div class="row justify-content-center">
-          <div class="col-md-8">
-            <div class="resume-wrap ftco-animate">
-              <span class="date">May – July 2024</span>
-              <h2>Cipher School</h2>
-              <span class="position">C++</span>
-              <div class="mt-4">
-                <p>C++ is a powerful and widely used general-purpose programming language.</p>
-                <ul>
-                  <li>
-                    Designed and developed interactive modules and coding challenges to strengthen understanding of OOP, data
-                    structures, and algorithms.
-                  </li>
-                  <li>Built and optimized C++ programs to improve debugging, logical thinking, and efficiency.</li>
-                  <li>Collaborated with the team to implement new C++ functionalities in the learning platform.</li>
-                  <li>Wrote clean, well-documented C++ code and resolved critical bugs for stability and performance.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <br /><br />
-      </div>
-    </section>
-
-    <!-- Certificates -->
-    <section class="ftco-section ftco-no-pb" id="certificates-section">
-      <div class="container">
-        <div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Certificates</h1>
-            <h2 class="mb-4">Certificates</h2>
-            <p>Below are the certificates that I have completed.</p>
-          </div>
-        </div>
-
-        <div class="row">
-          <!-- Certificate 1 -->
-          <div class="col-md-4 ftco-animate">
-            <div class="cert-wrap">
-              <img src="images/udemy.jpg" class="img-fluid rounded shadow" alt="Udemy certificate: Data Structures & Algorithms using C/C++" loading="lazy" />
-              <p class="text-center mt-2">Mastering Data Structures & Algorithms using C and C++</p>
-            </div>
-          </div>
-
-          <!-- Certificate 2 -->
-          <div class="col-md-4 ftco-animate">
-            <div class="cert-wrap">
-              <img src="images/Python_basic.jpg" class="img-fluid rounded shadow" alt="HackerRank Python Basic certificate" loading="lazy" />
-              <p class="text-center mt-2">Python Basic</p>
-            </div>
-          </div>
-
-          <!-- Certificate 3 -->
-          <div class="col-md-4 ftco-animate">
-            <div class="cert-wrap">
-              <img src="images/2.jpg" class="img-fluid rounded shadow" alt="Deep Learning Foundations: NLP with TensorFlow certificate" loading="lazy" />
-              <p class="text-center mt-2">Deep Learning Foundations: Natural Language Processing with TensorFlow</p>
-            </div>
-          </div>
-
-          <!-- Certificate 4 -->
-          <div class="col-md-4 ftco-animate mt-4">
-            <div class="cert-wrap">
-              <img src="images/C++.jpg" class="img-fluid rounded shadow" alt="C++ certificate" loading="lazy" />
-              <p class="text-center mt-2">C++</p>
-            </div>
-          </div>
-
-          <!-- Certificate 5 -->
-          <div class="col-md-4 ftco-animate mt-4">
-            <div class="cert-wrap">
-              <img src="images/4.jpg" class="img-fluid rounded shadow" alt="Getting Started with AI and Machine Learning certificate" loading="lazy" />
-              <p class="text-center mt-2">Getting Started with AI and Machine Learning</p>
-            </div>
-          </div>
-
-          <!-- Certificate 6 -->
-          <div class="col-md-4 ftco-animate mt-4">
-            <div class="cert-wrap">
-              <img src="images/5.jpg" class="img-fluid rounded shadow" alt="Python Programming certificate" loading="lazy" />
-              <p class="text-center mt-2">Python Programming</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-        <div class="row justify-content-center mt-5"><div class="col-md-10">
-        <h3 class="mb-3">Important Certifications</h3>
-        <ul>
-          <li>IBM DevOps and Software Engineering — IBM/Coursera, Nov 2024 | Credential ID: EM1HI6GFMZBU</li>
-          <li>Deep Learning — NPTEL, Nov 2025 | Credential ID: NPTEL25CS106S458700587</li>
-          <li>Introduction to Internet of Things — NPTEL, Nov 2025 | Credential ID: NPTEL25CS147S958700377</li>
-          <li>Software Testing and Automation Specialization — University of Minnesota/Coursera, Nov 2025 | Credential ID: 5UQY7V6ZK15Q</li>
-          <li>Electronic Arts Software Engineering Job Simulation — Forage, Jun 2025 | Credential ID: SGAFxZpog2NRvsw8u</li>
-          <li>Getting Started with AI and Machine Learning — LinkedIn Learning, Mar 2023</li>
-        </ul></div></div>
-
-    <!-- Education -->
-    <section class="ftco-section" id="education-section">
-      <div class="container">
-        <div class="row">
-          <h1 class="big-4">Education</h1>
-          <div class="underline"></div>
-        </div>
-        <br />
-        <div class="row">
-          <div class="col-md-6">
-            <div class="resume-wrap ftco-animate">
-              <span class="date">Sep 2022–May 2026</span>
-              <h2>B.Tech Computer Science and Engineering</h2>
-              <span class="position">Lovely Professional University</span>
-              <p class="mt-4">DevOps, Machine Learning/AI and Full Stack development.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="resume-wrap ftco-animate">
-              <span class="date">2020–2022</span>
-              <h2>Higher Secondary School</h2>
-              <span class="position">SR Prime Jr College</span>
-              <p class="mt-4">Percentage: 68%</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="ftco-section" id="project-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>DevOps, Machine Learning and Full Stack projects — with dates, skills and GitHub links.</p>
-          </div>
-        </div>
-
-        <div class="row d-flex justify-content-center">
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/SmartCourier" target="_blank" rel="noopener">📦 SmartCourier — Event-Driven Courier Platform</a></h3>
-<p><strong>Aug 2026–Sep 2026</strong><br>Skills: Docker, Spring Boot, React.js<br>6 Spring Boot microservices, Eureka, RabbitMQ, MySQL, Zipkin, Docker Compose, React/TypeScript portals, JWT/RBAC + 2FA.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/Vehicle-Detection-in-Foggy-Weather" target="_blank" rel="noopener">🌫️ Vehicle Detection in Foggy Weather</a></h3>
-<p><strong>Apr 2026–Jun 2026</strong><br>Skills: Docker, Kubernetes, Machine Learning, Computer Vision, Python, Deep Learning<br>YOLOv8 + Dark Channel Prior, FastAPI, Kubernetes, Prometheus/Grafana monitoring.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform" target="_blank" rel="noopener">🧭 Jharkhand Tourism Platform</a></h3>
-<p><strong>Jan 2026–Apr 2026</strong><br>Skills: React.js, Node.js, MongoDB, Artificial Intelligence<br>MERN, AI itinerary planner (Gemini/Groq), role-based dashboards, booking/vendor workflows.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/url-shortener" target="_blank" rel="noopener">🔗 URL Shortener Service</a></h3>
-<p><strong>Mar 2026–Apr 2026</strong><br>Skills: Python<br>Flask, SQLite, short links + click analytics API.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://insta-stay-topaz.vercel.app" target="_blank" rel="noopener">🌐 InstaStay — Hotel Booking Platform</a></h3>
-<p><strong>Sep 2025–Dec 2025</strong><br>Skills: React.js, Node.js, MongoDB<br>MERN, Stripe, Cloudinary, dashboards, deployed live.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/RealEstiMate-CI-CD" target="_blank" rel="noopener">🔁 RealEstiMate-CI-CD</a></h3>
-<p><strong>Oct 2025–Nov 2025</strong><br>Skills: Docker, CI/CD, Machine Learning, Python<br>House price prediction, FastAPI, Docker, Jenkins CI/CD to DockerHub.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/Next-Word-Prediction-Using-RNN-and-Word-Embedding" target="_blank" rel="noopener">🧠 Next Word Prediction Using RNN</a></h3>
-<p><strong>Aug 2025–Sep 2025</strong><br>Skills: Python, Machine Learning, Deep Learning, Artificial Intelligence, TensorFlow<br>TensorFlow, word embeddings, SimpleRNN, temperature sampling.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/Smart-Factory-Personal-Protective-Equipment-PPE-Detection-System" target="_blank" rel="noopener">🦺 Smart Factory PPE Detection</a></h3>
-<p><strong>Jun 2025–Jul 2025</strong><br>Skills: Docker, Kubernetes, Computer Vision, Machine Learning, Python<br>YOLOv8 helmet/vest detection, Streamlit, Docker/Kubernetes, Prometheus.</p></div></div></div>
-<div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end"><div class="text mt-3 float-right d-block">
-<h3 class="heading"><a href="https://github.com/siddanthgaikwad/Real-Time-Hospital-Bed-Monitoring-" target="_blank" rel="noopener">🏥 Real-Time Hospital Bed Monitoring</a></h3>
-<p><strong>Mar 2025–May 2025</strong><br>Skills: Computer Vision, Machine Learning, Python, Deep Learning<br>YOLOv4/OpenCV, 15–20 FPS live video analytics.</p></div></div></div>
-        </div>
-        <!-- /row -->
-      </div>
-    </section>
-
-    <!-- GitHub CTA / Counter -->
-    <section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <div class="container">
-        <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-          <div class="row justify-content-center">
-            <div class="col-md-7 ftco-animate text-center">
-              <h2>More projects on <span>GitHub</span></h2>
-              <div class="heading">
-                <h4>DevOps • Machine Learning • Full Stack — available immediately</h4>
-                <br />
-                <p>
-                  <a href="https://github.com/siddanthgaikwad" class="btn btn-primary py-3 px-5" target="_blank" rel="noopener"
-                    >GitHub</a>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-            <div class="align-self-stretch box p-4 text-center">
-              <div class="icon d-flex align-items-center justify-content-center">
-                <span class="icon-map-signs" aria-hidden="true"></span>
-              </div>
-              <h3 class="mb-4">Address</h3>
-              <p>Hyderabad, India</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-            <div class="align-self-stretch box p-4 text-center">
-              <div class="icon d-flex align-items-center justify-content-center">
-                <span class="icon-phone2" aria-hidden="true"></span>
-              </div>
-              <h3 class="mb-4">Contact Number</h3>
-              <p><a href="tel:+916300684603">+91 6300684603</a></p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-            <div class="align-self-stretch box p-4 text-center">
-              <div class="icon d-flex align-items-center justify-content-center">
-                <span class="icon-paper-plane" aria-hidden="true"></span>
-              </div>
-              <h3 class="mb-4">Email Address</h3>
-              <p><a href="mailto:siddgaikwad000@gmail.com">siddgaikwad000@gmail.com</a></p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-            <div class="align-self-stretch box p-4 text-center">
-              <div class="icon d-flex align-items-center justify-content-center">
-                <span class="icon-globe" aria-hidden="true"></span>
-              </div>
-              <h3 class="mb-4">Download Resume</h3>
-              <p><a href="files/SpecializedCV.pdf" download>resumelink</a></p>
-            </div>
-          </div>
-
-          <div class="container">
-            <br /><br /><br />
-            <ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-              <li class="ftco-animate normal-txt">Find me on</li>
-              <li class="ftco-animate">
-                <a href="https://www.linkedin.com/in/siddanthgaikwad/" target="_blank" rel="noopener" aria-label="LinkedIn"
-                  ><span class="icon-linkedin"></span
-                ></a>
-              </li>
-              <li class="ftco-animate">
-                <a href="https://x.com/siddgaikwad0" target="_blank" rel="noopener" aria-label="Twitter / X"
-                  ><span class="icon-twitter"></span
-                ></a>
-              </li>
-              <li class="ftco-animate">
-                <a href="https://www.instagram.com/__siddxx/" target="_blank" rel="noopener" aria-label="Instagram"
-                  ><span class="icon-instagram"></span
-                ></a>
-              </li>
-            </ul>
-            <br />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="ftco-footer ftco-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <p>&copy; 2026 Siddanth Gaikwad. All Rights Reserved.</p>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Loader -->
-    <div id="ftco-loader" class="show fullscreen" aria-hidden="true">
-      <svg class="circular" width="48px" height="48px" role="img" aria-label="Loading">
-        <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
-        <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00" />
-      </svg>
-    </div>
-
-    <!-- JS: libs -->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/jquery-migrate-3.0.1.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.easing.1.3.js"></script>
-    <script src="js/jquery.waypoints.min.js"></script>
-    <script src="js/jquery.stellar.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/jquery.animateNumber.min.js"></script>
-    <script src="js/scrollax.min.js"></script>
-    <script src="js/main.js"></script>
-
-    <!-- Typing animation (smooth, multiple phrases) -->
-    <script>
-      (function () {
-        const el = document.getElementById("typing-animation");
-        if (!el) return;
-
-        const phrases = ["DevOps Engineer", "Machine Learning Engineer", "Full Stack Developer", "Available Immediately"];
-        const typeDelay = 120;
-        const eraseDelay = 80;
-        const holdDelay = 1300;
-
-        let p = 0; // phrase index
-        let i = 0; // letter index
-        let typing = true;
-
-        function tick() {
-          const current = phrases[p];
-
-          if (typing) {
-            el.textContent = current.slice(0, i + 1);
-            i++;
-            if (i === current.length) {
-              typing = false;
-              setTimeout(tick, holdDelay);
-              return;
-            }
-            setTimeout(tick, typeDelay);
-          } else {
-            el.textContent = current.slice(0, i - 1);
-            i--;
-            if (i === 0) {
-              typing = true;
-              p = (p + 1) % phrases.length;
-              setTimeout(tick, typeDelay);
-              return;
-            }
-            setTimeout(tick, eraseDelay);
-          }
-        }
-
-        // Start when DOM is ready
-        if (document.readyState === "loading") {
-          document.addEventListener("DOMContentLoaded", tick);
-        } else {
-          tick();
-        }
-      })();
-    </script>
-  </body>
+<script>
+const projects=[
+["📦 SmartCourier — Event-Driven Courier Platform","Aug 2026 – Sep 2026","Docker, Spring Boot, React.js","6 Spring Boot microservices, Eureka, RabbitMQ, MySQL, Zipkin, Docker Compose, React/TypeScript portals, JWT/RBAC + 2FA.","https://github.com/siddanthgaikwad/SmartCourier"],
+["🌫️ Vehicle Detection in Foggy Weather","Apr 2026 – Jun 2026","Docker, Kubernetes, Machine Learning, Computer Vision, Python, Deep Learning","YOLOv8 + Dark Channel Prior, FastAPI, Kubernetes, Prometheus/Grafana monitoring.","https://github.com/siddanthgaikwad/Vehicle-Detection-in-Foggy-Weather"],
+["🧭 Jharkhand Tourism Platform","Jan 2026 – Apr 2026","React.js, Node.js, MongoDB, Artificial Intelligence","MERN, AI itinerary planner (Gemini/Groq), role-based dashboards, booking/vendor workflows.","https://github.com/siddanthgaikwad/Jharkhand-Tourism-Platform"],
+["🔗 URL Shortener Service","Mar 2026 – Apr 2026","Python","Flask, SQLite, short links + click analytics API.","https://github.com/siddanthgaikwad/url-shortener"],
+["🌐 InstaStay — Hotel Booking Platform","Sep 2025 – Dec 2025","React.js, Node.js, MongoDB","MERN, Stripe, Cloudinary, dashboards, deployed live.","https://insta-stay-topaz.vercel.app"],
+["🔁 RealEstiMate-CI-CD","Oct 2025 – Nov 2025","Docker, CI/CD, Machine Learning, Python","House price prediction, FastAPI, Docker, Jenkins CI/CD to DockerHub.","https://github.com/siddanthgaikwad/RealEstiMate-CI-CD"],
+["🧠 Next Word Prediction Using RNN","Aug 2025 – Sep 2025","Python, Machine Learning, Deep Learning, Artificial Intelligence, TensorFlow","TensorFlow, word embeddings, SimpleRNN, temperature sampling.","https://github.com/siddanthgaikwad/Next-Word-Prediction-Using-RNN-and-Word-Embedding"],
+["🦺 Smart Factory PPE Detection","Jun 2025 – Jul 2025","Docker, Kubernetes, Computer Vision, Machine Learning, Python","YOLOv8 helmet/vest detection, Streamlit, Docker/Kubernetes, Prometheus.","https://github.com/siddanthgaikwad/Smart-Factory-Personal-Protective-Equipment-PPE-Detection-System"],
+["🏥 Real-Time Hospital Bed Monitoring","Mar 2025 – May 2025","Computer Vision, Machine Learning, Python, Deep Learning","YOLOv4/OpenCV, 15–20 FPS live video analytics.","https://github.com/siddanthgaikwad/Real-Time-Hospital-Bed-Monitoring-"]
+];
+document.getElementById('project-grid').innerHTML=projects.map(p=>
+`<article class="card"><p class="date">${p[1]}</p><h3><a href="${p[4]}" target="_blank" rel="noopener">${p[0]}</a></h3><p class="skills">Skills: ${p[2]}</p><p>${p[3]}</p><p style="margin-top:12px"><a href="${p[4]}" target="_blank" rel="noopener">Open project →</a></p></article>`).join('');
+const certs=[
+["IBM DevOps and Software Engineering","IBM / Coursera • Nov 2024","EM1HI6GFMZBU","https://coursera.org/verify/professional-cert/EM1HI6GFMZBU"],
+["Deep Learning","NPTEL • Nov 2025","NPTEL25CS106S458700587",""],
+["Introduction to Internet of Things","NPTEL • Nov 2025","NPTEL25CS147S958700377",""],
+["Software Testing and Automation Specialization","University of Minnesota / Coursera • Nov 2025","5UQY7V6ZK15Q","https://coursera.org/verify/specialization/5UQY7V6ZK15Q"],
+["Electronic Arts Software Engineering Job Simulation","Forage • Jun 2025","SGAFxZpog2NRvsw8u",""],
+["Getting Started with AI and Machine Learning","LinkedIn Learning • Mar 2023","",""]
+];
+document.getElementById('cert-grid').innerHTML=certs.map(c=>
+`<article class="card"><h3>${c[0]}</h3><p class="date">${c[1]}</p>${c[2]?`<p class="cred">Credential ID: ${c[2]}</p>`:''}${c[3]?`<p style="margin-top:10px"><a href="${c[3]}" target="_blank" rel="noopener">Verify credential →</a></p>`:''}</article>`).join('');
+</script>
+</body>
 </html>
